@@ -1,0 +1,22 @@
+{
+  "name": "logline",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.4"
+  },
+  "scripts": {
+    "build": "esbuild ui/app.jsx --bundle --minify --outfile=dist/app.js",
+    "start": "node src/server.js",
+    "demo": "node demo/emitter.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.3"
+  }
+}
